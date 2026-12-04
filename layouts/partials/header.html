@@ -1,0 +1,17 @@
+<header class="site-header tone-dark">
+  <div class="wrap site-header__in">
+    <a class="brand" href="{{ "/" | relURL }}">
+      {{ partial "logo.html" . }}
+      <span>{{ site.Title }}</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="nav" aria-label="Main">
+      {{ range (where site.RegularPages "Section" "sections").ByWeight }}
+        {{ $id := partial "section-id.html" . }}
+        {{ with .Params.nav }}
+          {{ if . }}<a href="{{ printf "/#%s" $id | relURL }}">{{ . }}</a>{{ end }}
+        {{ end }}
+      {{ end }}
+    </nav>
+  </div>
+</header>

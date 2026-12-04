@@ -1,0 +1,13 @@
+<footer class="site-footer tone-dark">
+  <div class="wrap site-footer__in">
+    <div>
+      <a class="brand" href="{{ "/" | relURL }}">{{ partial "logo.html" . }}<span>{{ site.Title }}</span></a>
+      {{ with site.Params.footer_note }}<p class="site-footer__note">{{ . }}</p>{{ end }}
+    </div>
+    <div class="site-footer__links">
+      {{ with site.Params.email }}<a href="mailto:{{ . }}">{{ . }}</a>{{ end }}
+      {{ partial "social.html" . }}
+    </div>
+  </div>
+  <div class="wrap site-footer__legal">© {{ now.Year }} {{ site.Title }}</div>
+</footer>

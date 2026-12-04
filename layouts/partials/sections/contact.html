@@ -1,0 +1,16 @@
+{{ $id := partial "section-id.html" . }}
+<section id="{{ $id }}" class="section tone-{{ .Params.tone | default "dark" }}">
+  <div class="wrap order">
+    <div class="order__main">
+      <h2>{{ .Title }}</h2>
+      <div class="prose">{{ .Content }}</div>
+      {{ with site.Params.email }}<p class="actions"><a class="btn" href="mailto:{{ . }}">Email us</a></p>{{ end }}
+      {{ partial "social.html" . }}
+    </div>
+    {{ with .Params.items }}
+    <dl class="order__details">
+      {{ range . }}<div><dt>{{ .label }}</dt><dd>{{ .value }}</dd></div>{{ end }}
+    </dl>
+    {{ end }}
+  </div>
+</section>

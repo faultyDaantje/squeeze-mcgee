@@ -1,0 +1,13 @@
+{{ define "main" }}
+  {{/* Every file in content/sections/ becomes one section, ordered by "weight".
+       The "type" in each file picks the layout from layouts/partials/sections/. */}}
+  {{ range (where site.RegularPages "Section" "sections").ByWeight }}
+    {{ $type := .Params.type | default "text" }}
+    {{ $partial := printf "sections/%s.html" $type }}
+    {{ if templates.Exists (printf "partials/%s" $partial) }}
+      {{ partial $partial . }}
+    {{ else }}
+      {{ partial "sections/text.html" . }}
+    {{ end }}
+  {{ end }}
+{{ end }}

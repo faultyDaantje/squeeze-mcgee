@@ -1,0 +1,19 @@
+{{ $id := partial "section-id.html" . }}
+<section id="{{ $id }}" class="hero tone-dark">
+  <div class="wrap hero__in">
+    <div class="hero__text">
+      <h1>{{ .Title }}</h1>
+      <div class="hero__lead">{{ .Content }}</div>
+      <div class="actions">
+        {{ range .Params.buttons }}
+          <a class="btn{{ if eq (.style | default "") "secondary" }} btn--ghost{{ end }}" href="{{ partial "link.html" .url }}">{{ .label }}</a>
+        {{ end }}
+      </div>
+    </div>
+    <div class="hero__media">
+      {{ with .Params.image }}
+        <img src="{{ . | relURL }}" alt="{{ $.Params.alt }}" width="736" height="414">
+      {{ end }}
+    </div>
+  </div>
+</section>

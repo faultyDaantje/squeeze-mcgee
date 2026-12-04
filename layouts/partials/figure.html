@@ -1,0 +1,10 @@
+{{/* Image with a placeholder when no image is set.
+     Pass: src, alt, label (placeholder text), caption, class */}}
+<figure class="figure {{ .class }}">
+  {{ if .src }}
+    <img src="{{ .src | relURL }}" alt="{{ .alt | default "" }}" loading="lazy">
+  {{ else }}
+    <div class="figure__ph"><span>{{ .label | default "Add a photo" }}</span></div>
+  {{ end }}
+  {{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>

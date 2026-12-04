@@ -1,0 +1,19 @@
+{{ if .Params.items }}
+{{ $id := partial "section-id.html" . }}
+<section id="{{ $id }}" class="section tone-{{ .Params.tone | default "paper" }}">
+  <div class="wrap">
+    <h2>{{ .Title }}</h2>
+    {{ with .Params.intro }}<p class="lead">{{ . }}</p>{{ end }}
+    <ul class="quotes">
+      {{ range .Params.items }}
+      <li>
+        <figure class="quote">
+          <blockquote><p>{{ .quote }}</p></blockquote>
+          <figcaption>{{ .name }}{{ with .detail }}, {{ . }}{{ end }}</figcaption>
+        </figure>
+      </li>
+      {{ end }}
+    </ul>
+  </div>
+</section>
+{{ end }}

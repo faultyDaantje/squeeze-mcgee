@@ -1,0 +1,12 @@
+{{ $id := partial "section-id.html" . }}
+<section id="{{ $id }}" class="section tone-{{ .Params.tone | default "paper" }}">
+  <div class="wrap">
+    <h2>{{ .Title }}</h2>
+    {{ with .Params.intro }}<p class="lead">{{ . }}</p>{{ end }}
+    <div class="gallery">
+      {{ range .Params.items }}
+        {{ partial "figure.html" (dict "src" .image "alt" .alt "label" .label "caption" .caption) }}
+      {{ end }}
+    </div>
+  </div>
+</section>

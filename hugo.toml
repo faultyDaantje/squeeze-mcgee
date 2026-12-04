@@ -1,0 +1,34 @@
+# ─────────────────────────────────────────────────────────────
+#  Squeeze McGee – site settings
+#  Change the values below; everything else updates automatically.
+# ─────────────────────────────────────────────────────────────
+baseURL      = "https://example.com/"   # <- your real web address once you publish
+languageCode = "en"
+title        = "Squeeze McGee"
+
+# We only need the home page, so skip the extra page types
+disableKinds = ["taxonomy", "term", "RSS"]
+[params.analytics]
+  goatcounter = ""   # your GoatCounter site code, e.g. "squeezemcgee"
+  plausible = ""     # or your domain for Plausible; leave unused ones empty
+
+[params]
+  tagline     = "The Tube Squeezer"
+  description = "The Squeeze McGee Tube Squeezer gets the last bit out of any tube, with less effort. A student company product."
+  email       = "hello@example.com"     # <- shown on the Order section; delete the line to hide it
+  ogImage     = "images/hero.png"       # <- picture shown when the link is shared
+  # logo      = "images/logo.png"       # <- uncomment to use your own logo image instead of the built-in mark
+
+  footer_note = "A student company from HZ."
+
+  # Social links: copy a block to add more, delete a block to remove one.
+  # Icons exist for Instagram, Facebook, LinkedIn and YouTube; other names show as text only.
+  [[params.social]]
+    name = "Instagram"
+    url  = "https://instagram.com/"
+  [[params.social]]
+    name = "Facebook"
+    url  = "https://facebook.com/"
+  [[params.social]]
+    name = "TikTok"
+    url  = "https://tiktok.com/"

@@ -1,0 +1,9 @@
+{{ with site.Params.logo }}
+  <img class="logo" src="{{ . | relURL }}" alt="" height="32">
+{{ else }}
+  <svg class="logo" viewBox="0 0 40 40" width="32" height="32" aria-hidden="true">
+    <rect width="40" height="40" rx="10" fill="#22D3CC"/>
+    <circle cx="14" cy="15" r="5.5" fill="#050607"/>
+    <circle cx="27" cy="27" r="3.5" fill="#050607"/>
+  </svg>
+{{ end }}

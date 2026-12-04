@@ -1,0 +1,1 @@
+{{- .Params.id | default (replaceRE "^[0-9]+-" "" .File.ContentBaseName) -}}

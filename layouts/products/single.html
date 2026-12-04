@@ -1,0 +1,63 @@
+{{ define "main" }}
+<article class="product">
+
+  <section class="product-hero tone-dark">
+    <div class="wrap product-hero__in">
+      <div>
+        <p class="crumb"><a href="{{ "/#products" | relURL }}">All products</a></p>
+        {{ with .Params.status }}<span class="badge">{{ . }}</span>{{ end }}
+        <h1>{{ .Title }}</h1>
+        <p class="hero__lead">{{ .Params.summary }}</p>
+        <div class="actions">
+          <a class="btn" href="{{ "/#order" | relURL }}">Order in person</a>
+        </div>
+      </div>
+      <div class="product-hero__media">
+        {{ partial "figure.html" (dict "src" .Params.image "alt" .Params.alt "label" (.Params.placeholder | default "Product photo")) }}
+      </div>
+    </div>
+  </section>
+
+  {{ with .Content }}
+  <section class="section tone-paper">
+    <div class="wrap narrow"><div class="prose">{{ . }}</div></div>
+  </section>
+  {{ end }}
+
+  {{ with .Params.specs }}
+  <section id="details" class="section tone-white">
+    <div class="wrap features">
+      <div class="features__head"><h2>{{ $.Params.specs_title | default "Product details" }}</h2></div>
+      <dl class="specs">
+        {{ range . }}<div><dt>{{ .label }}</dt><dd>{{ .value }}</dd></div>{{ end }}
+      </dl>
+    </div>
+  </section>
+  {{ end }}
+
+  {{ with .Params.compare }}
+  <section id="before-after" class="section tone-paper">
+    <div class="wrap">
+      <h2>{{ .title | default "Before and after" }}</h2>
+      {{ with .intro }}<p class="lead">{{ . }}</p>{{ end }}
+      <div class="compare">
+        {{ with .before }}{{ partial "figure.html" (dict "src" .image "alt" .alt "label" .label "caption" .caption "class" "figure--before") }}{{ end }}
+        {{ with .after }}{{ partial "figure.html" (dict "src" .image "alt" .alt "label" .label "caption" .caption "class" "figure--after") }}{{ end }}
+      </div>
+    </div>
+  </section>
+  {{ end }}
+
+  <section class="section tone-dark">
+    <div class="wrap narrow">
+      <h2>Want one?</h2>
+      <div class="prose"><p>We sell in person. Check the home page for where and when, or send us a message.</p></div>
+      <p class="actions">
+        <a class="btn" href="{{ "/#order" | relURL }}">How to order</a>
+        <a class="btn btn--ghost" href="{{ "/#products" | relURL }}">Back to all products</a>
+      </p>
+    </div>
+  </section>
+
+</article>
+{{ end }}

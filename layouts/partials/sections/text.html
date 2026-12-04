@@ -1,0 +1,16 @@
+{{ $id := partial "section-id.html" . }}
+{{ $hasFigure := or .Params.image .Params.placeholder }}
+<section id="{{ $id }}" class="section tone-{{ .Params.tone | default "paper" }}">
+  <div class="wrap {{ if $hasFigure }}split{{ if eq (.Params.side | default "right") "left" }} split--rev{{ end }}{{ else }}narrow{{ end }}">
+    <div class="split__text">
+      <h2>{{ .Title }}</h2>
+      <div class="prose">{{ .Content }}</div>
+      {{ with .Params.button }}<p class="actions"><a class="btn" href="{{ partial "link.html" .url }}">{{ .label }}</a></p>{{ end }}
+    </div>
+    {{ if $hasFigure }}
+    <div class="split__media">
+      {{ partial "figure.html" (dict "src" .Params.image "alt" .Params.alt "label" .Params.placeholder) }}
+    </div>
+    {{ end }}
+  </div>
+</section>

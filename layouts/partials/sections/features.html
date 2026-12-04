@@ -1,0 +1,15 @@
+{{ $id := partial "section-id.html" . }}
+<section id="{{ $id }}" class="section tone-{{ .Params.tone | default "paper" }}">
+  <div class="wrap features">
+    <div class="features__head">
+      <h2>{{ .Title }}</h2>
+      {{ with .Params.intro }}<p class="lead">{{ . }}</p>{{ end }}
+      {{ with .Params.button }}<p class="actions"><a class="btn" href="{{ partial "link.html" .url }}">{{ .label }}</a></p>{{ end }}
+    </div>
+    <ul class="features__list">
+      {{ range .Params.items }}
+      <li><h3>{{ .title }}</h3><p>{{ .text }}</p></li>
+      {{ end }}
+    </ul>
+  </div>
+</section>
