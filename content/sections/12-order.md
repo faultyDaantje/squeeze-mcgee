@@ -3,6 +3,9 @@ title: Order in person
 type: contact
 weight: 10
 tone: dark
+donate:
+  label: Support us!
+  url: https://studentenbedrijf.nl/student_bedrijf/squeeze-mcgee/
 nav: Order
 items:
   - label: Where

@@ -4,7 +4,10 @@
     <div class="order__main">
       <h2>{{ .Title }}</h2>
       <div class="prose">{{ .Content }}</div>
-      {{ with site.Params.email }}<p class="actions"><a class="btn" href="mailto:{{ . }}">Email us</a></p>{{ end }}
+      <p class="actions">
+        {{ with site.Params.email }}<a class="btn" href="mailto:{{ . }}">Email us</a>{{ end }}
+        {{ with .Params.donate }}<a class="btn btn--ghost" href="{{ .url }}" target="_blank" rel="noopener">{{ .label }}</a>{{ end }}
+      </p>
       {{ partial "social.html" . }}
     </div>
     {{ with .Params.items }}
