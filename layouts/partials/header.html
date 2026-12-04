@@ -9,7 +9,7 @@
       {{ range (where site.RegularPages "Section" "sections").ByWeight }}
         {{ $id := partial "section-id.html" . }}
         {{ with .Params.nav }}
-          {{ if . }}<a href="{{ partial "link.html" (printf "/#%s" $id) }}">{{ . }}</a>{{ end }}
+          {{ if . }}<a href="{{ site.Home.RelPermalink }}#{{ $id }}">{{ . }}</a>{{ end }}
         {{ end }}
       {{ end }}
     </nav>
