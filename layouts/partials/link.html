@@ -1,1 +1,8 @@
-{{- if hasPrefix . "/" }}{{ . | relURL }}{{ else }}{{ . }}{{ end -}}
+{{- if hasPrefix . "/" -}}
+  {{- $parts := split . "#" -}}
+  {{- $frag := "" -}}
+  {{- if gt (len $parts) 1 }}{{ $frag = index $parts 1 }}{{ end -}}
+  {{- index $parts 0 | relURL -}}{{- if $frag }}#{{ $frag }}{{ end -}}
+{{- else -}}
+  {{- . -}}
+{{- end -}}
