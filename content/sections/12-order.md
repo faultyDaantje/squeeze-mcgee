@@ -9,11 +9,13 @@ donate:
 nav: Order
 items:
   - label: Where
-    value: "HZ Middelburg"
+    value: HZ Middelburg
   - label: When
-    value: "By appointment"
-  - label: Price
+    value: By appointment
+  - label: Squeezer
     value: "€5"
+  - label: With mount
+    value: "€7 (squeezer + wall mount)"
   - label: Payment
     value: In person
 ---

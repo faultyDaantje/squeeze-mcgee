@@ -4,7 +4,6 @@ type: gallery
 weight: 5
 tone: paper
 nav: Gallery
-intro: Add your own photos by putting them in static/images/ and listing them below.
 items:
   - image: images/hero.png
     alt: The Tube Squeezer on a reflective surface
