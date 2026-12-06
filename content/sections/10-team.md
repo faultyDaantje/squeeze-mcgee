@@ -1,7 +1,7 @@
 ---
 title: Meet the team
 type: team
-weight: 8
+weight: 10
 tone: white
 nav: Team
 items:
@@ -9,9 +9,9 @@ items:
     role: "CEO"
     # image: images/team-1.jpg
   - name: "Melle"
-    role: "Co-CEO, Financial departement"
+    role: "Co-CEO, Financial department"
   - name: "Nina"
-    role: "Financial departement"
+    role: "Financial department"
   - name: "Yassine"
     role: ""
   - name: "Zain"

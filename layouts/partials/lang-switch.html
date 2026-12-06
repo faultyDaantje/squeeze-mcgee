@@ -1,0 +1,11 @@
+{{ if hugo.IsMultilingual }}
+<nav class="lang" aria-label="{{ i18n "language" }}">
+  {{ range .AllTranslations }}
+    {{ if eq .Language.Lang $.Language.Lang }}
+      <span class="lang__item is-current" lang="{{ .Language.Lang }}" aria-label="{{ i18n (printf "lang_%s" .Language.Lang) }}" aria-current="true">{{ upper .Language.Lang }}</span>
+    {{ else }}
+      <a class="lang__item" href="{{ .RelPermalink }}" lang="{{ .Language.Lang }}" hreflang="{{ .Language.Lang }}" aria-label="{{ i18n (printf "lang_%s" .Language.Lang) }}">{{ upper .Language.Lang }}</a>
+    {{ end }}
+  {{ end }}
+</nav>
+{{ end }}

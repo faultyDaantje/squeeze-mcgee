@@ -1,0 +1,10 @@
+{{/* Tells search engines what this site is. Organisation on the home page, Product on product pages. */}}
+{{ $ld := dict }}
+{{ if .IsHome }}
+  {{ $ld = dict "@context" "https://schema.org" "@type" "Organization" "name" site.Title "url" .Permalink "description" site.Params.description }}
+{{ else if eq .Section "products" }}
+  {{ $ld = dict "@context" "https://schema.org" "@type" "Product" "name" .Title "description" (.Params.summary | default site.Params.description) "brand" (dict "@type" "Brand" "name" site.Title) }}
+  {{ with .Params.image }}{{ $ld = merge $ld (dict "image" (. | absURL)) }}{{ end }}
+  {{ with .Params.price }}{{ $ld = merge $ld (dict "offers" (dict "@type" "Offer" "price" (string .) "priceCurrency" "EUR" "url" $.Permalink)) }}{{ end }}
+{{ end }}
+{{ if $ld }}<script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>{{ end }}

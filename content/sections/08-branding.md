@@ -2,7 +2,7 @@
 draft: true
 title: Put your name on the knob
 type: text
-weight: 6
+weight: 8
 tone: white
 placeholder: "Photo: a squeezer with custom branding"
 side: left

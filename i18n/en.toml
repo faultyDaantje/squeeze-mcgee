@@ -1,0 +1,76 @@
+[skip]
+other = "Skip to content"
+[menu]
+other = "Menu"
+[language]
+other = "Language"
+[lang_en]
+other = "English"
+[lang_nl]
+other = "Nederlands"
+[og_locale]
+other = "en_US"
+
+[email_us]
+other = "Email us"
+[see_details]
+other = "See details"
+[all_products]
+other = "All products"
+[order_in_person]
+other = "Reserve yours"
+[product_details]
+other = "Product details"
+[before_after]
+other = "Before and after"
+[want_one]
+other = "Want one?"
+[want_one_text]
+other = "Reserve one and collect it from us in person. You pay when you pick it up."
+[how_to_order]
+other = "Reserve yours"
+[back_to_products]
+other = "Back to all products"
+[product_photo]
+other = "Product photo"
+[add_photo]
+other = "Add a photo"
+
+[res_next]
+other = "What happens next"
+[res_choose]
+other = "What would you like to reserve?"
+[res_qty]
+other = "Quantity"
+[res_less]
+other = "One less"
+[res_more]
+other = "One more"
+[res_total]
+other = "Total"
+[res_name]
+other = "Name"
+[res_email]
+other = "Email address"
+[res_message]
+other = "Message (optional)"
+[res_message_hint]
+other = "Preferred pickup time, branding wishes, questions…"
+[res_submit]
+other = "Send reservation"
+[res_sending]
+other = "Sending…"
+[res_privacy]
+other = "We only use your details to arrange your reservation. You pay nothing now: you pay when you collect."
+[res_success_title]
+other = "Reservation received"
+[res_success_text]
+other = "Thanks, {name}! We will email you to agree a time."
+[res_again]
+other = "Make another reservation"
+[res_error]
+other = "Something went wrong. Please try again, or email us at"
+[res_required]
+other = "Please fill in this field."
+[res_email_invalid]
+other = "Please enter a valid email address."

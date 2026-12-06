@@ -6,29 +6,55 @@ baseURL      = "https://example.com/"   # <- your real web address once you publ
 languageCode = "en"
 title        = "Squeeze McGee"
 
-# We only need the home page, so skip the extra page types
-disableKinds = ["taxonomy", "term", "RSS"]
-[params.analytics]
-  goatcounter = ""   # your GoatCounter site code, e.g. "squeezemcgee"
-  plausible = ""     # or your domain for Plausible; leave unused ones empty
+# Languages: English lives at the root (/), Dutch at /nl/
+defaultContentLanguage         = "en"
+defaultContentLanguageInSubdir = false
+
+# We only need the home page and product pages
+disableKinds    = ["taxonomy", "term", "RSS"]
+enableRobotsTXT = true
+
+[languages]
+  [languages.en]
+    weight = 1
+  [languages.nl]
+    weight       = 2
+    languageCode = "nl"
+    # Texts that differ per language. Everything not listed here is shared.
+    [languages.nl.params]
+      tagline     = "De Tube Squeezer"
+      description = "De Squeeze McGee Tube Squeezer haalt het laatste restje uit elke tube, met minder moeite. Een product van een studentenbedrijf."
+      footer_note = "Een studentenbedrijf van HZ."
 
 [params]
   tagline     = "The Tube Squeezer"
   description = "The Squeeze McGee Tube Squeezer gets the last bit out of any tube, with less effort. A student company product."
-  email       = "hello@example.com"     # <- shown on the Order section; delete the line to hide it
+  email       = "contactsqueezemcgee@gmail.com"     # <- shown on the Order section; delete the line to hide it
   ogImage     = "images/hero.png"       # <- picture shown when the link is shared
   # logo      = "images/logo.png"       # <- uncomment to use your own logo image instead of the built-in mark
 
   footer_note = "A student company from HZ."
 
+  # Google Search Console: paste the code from the "HTML tag" verification method (only the content="..." value)
+  google_site_verification = ""
+
+  # Visitor statistics (only active on the published site)
+  [params.analytics]
+    goatcounter = ""   # your GoatCounter site code, e.g. "squeezemcgee"
+    plausible   = ""   # or your domain for Plausible; leave unused ones empty
+
+  # Reservation form. The form stays hidden until "endpoint" is filled in.
+  # Formspree:   endpoint = "https://formspree.io/f/xxxxxxxx"
+  # Web3Forms:   endpoint = "https://api.web3forms.com/submit"  and  access_key = "your-key"
+  [params.reservation]
+    endpoint   = "https://formspree.io/f/xjyrvjjr"
+    access_key = ""
+
   # Social links: copy a block to add more, delete a block to remove one.
   # Icons exist for Instagram, Facebook, LinkedIn and YouTube; other names show as text only.
   [[params.social]]
     name = "Instagram"
-    url  = "https://instagram.com/"
-  [[params.social]]
-    name = "Facebook"
-    url  = "https://facebook.com/"
+    url  = "https://www.instagram.com/officialsqueezemcgee/"
   [[params.social]]
     name = "TikTok"
     url  = "https://tiktok.com/"

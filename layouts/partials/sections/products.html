@@ -7,12 +7,12 @@
       {{/* One card per file in content/products/, ordered by weight */}}
       {{ range (where site.RegularPages "Section" "products").ByWeight }}
       <li class="product-card">
-        {{ partial "figure.html" (dict "src" .Params.image "alt" .Params.alt "label" (.Params.placeholder | default "Product photo")) }}
+        {{ partial "figure.html" (dict "src" .Params.image "alt" .Params.alt "label" (.Params.placeholder | default (i18n "product_photo"))) }}
         <div class="product-card__body">
           {{ with .Params.status }}<span class="badge">{{ . }}</span>{{ end }}
           <h3>{{ .Title }}</h3>
           <p>{{ .Params.summary }}</p>
-          <a class="btn btn--ghost" href="{{ .RelPermalink }}">See details</a>
+          <a class="btn btn--ghost" href="{{ .RelPermalink }}">{{ i18n "see_details" }}</a>
         </div>
       </li>
       {{ end }}

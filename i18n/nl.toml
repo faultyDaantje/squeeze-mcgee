@@ -1,0 +1,76 @@
+[skip]
+other = "Ga naar de inhoud"
+[menu]
+other = "Menu"
+[language]
+other = "Taal"
+[lang_en]
+other = "English"
+[lang_nl]
+other = "Nederlands"
+[og_locale]
+other = "nl_NL"
+
+[email_us]
+other = "Mail ons"
+[see_details]
+other = "Bekijk details"
+[all_products]
+other = "Alle producten"
+[order_in_person]
+other = "Reserveer de jouwe"
+[product_details]
+other = "Productdetails"
+[before_after]
+other = "Voor en na"
+[want_one]
+other = "Wil je er één?"
+[want_one_text]
+other = "Reserveer er één en haal hem bij ons op. Je betaalt als je hem ophaalt."
+[how_to_order]
+other = "Reserveer de jouwe"
+[back_to_products]
+other = "Terug naar alle producten"
+[product_photo]
+other = "Productfoto"
+[add_photo]
+other = "Voeg een foto toe"
+
+[res_next]
+other = "Wat gebeurt er daarna"
+[res_choose]
+other = "Wat wil je reserveren?"
+[res_qty]
+other = "Aantal"
+[res_less]
+other = "Eén minder"
+[res_more]
+other = "Eén meer"
+[res_total]
+other = "Totaal"
+[res_name]
+other = "Naam"
+[res_email]
+other = "E-mailadres"
+[res_message]
+other = "Bericht (optioneel)"
+[res_message_hint]
+other = "Gewenst moment van ophalen, wensen voor branding, vragen…"
+[res_submit]
+other = "Reservering versturen"
+[res_sending]
+other = "Versturen…"
+[res_privacy]
+other = "We gebruiken je gegevens alleen om je reservering te regelen. Je betaalt nu niets: je betaalt als je het ophaalt."
+[res_success_title]
+other = "Reservering ontvangen"
+[res_success_text]
+other = "Bedankt, {name}! We mailen je om een moment af te spreken."
+[res_again]
+other = "Nog een reservering maken"
+[res_error]
+other = "Er ging iets mis. Probeer het opnieuw of mail ons via"
+[res_required]
+other = "Vul dit veld in."
+[res_email_invalid]
+other = "Vul een geldig e-mailadres in."

@@ -1,7 +1,7 @@
 ---
 title: Questions
 type: faq
-weight: 9
+weight: 11
 tone: paper
 nav: FAQ
 items:
@@ -11,8 +11,6 @@ items:
     a: No. Place the flattened end of the tube in the slot and turn the knob.
   - q: Why use it instead of squeezing by hand?
     a: The rollers need less force than your fingers, while being able to empty the contents of the tube more than you would be able to by hand. The lobed knobs give a secure grip, so it is easier on your hands. 
-  - q: Can I get my own branding on the knob?
-    a: Yes. Contact us with your idea.
   - q: How do I order?
     a: We sell in person. See the Order section for where and when, or send us a message.
 ---

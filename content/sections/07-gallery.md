@@ -1,7 +1,7 @@
 ---
 title: See it in action
 type: gallery
-weight: 5
+weight: 7
 tone: paper
 nav: Gallery
 items:

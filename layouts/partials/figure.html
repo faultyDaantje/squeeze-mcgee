@@ -4,7 +4,7 @@
   {{ if .src }}
     <img src="{{ .src | relURL }}" alt="{{ .alt | default "" }}" loading="lazy">
   {{ else }}
-    <div class="figure__ph"><span>{{ .label | default "Add a photo" }}</span></div>
+    <div class="figure__ph"><span>{{ .label | default (i18n "add_photo") }}</span></div>
   {{ end }}
   {{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}
 </figure>

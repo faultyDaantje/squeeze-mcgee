@@ -1,7 +1,7 @@
 ---
 title: About Squeeze McGee
 type: text
-weight: 7
+weight: 9
 tone: paper
 nav: About
 placeholder: "Photo: the team at work"

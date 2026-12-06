@@ -2,6 +2,7 @@
 title: Tube Squeezer
 summary: Gets the last bit out of any tube, with less effort.
 weight: 1
+price: 5
 image: images/hero.png
 alt: The black Squeeze McGee Tube Squeezer with teal rollers and a lobed knob.
 
@@ -16,7 +17,7 @@ specs:
   - label: Colours
     value: "Black, White, Teal"
   - label: Works with
-    value: Tubes width a maximum width of 65mm and a wide range materials
+    value: Tubes up to 65mm wide, in a wide range of materials
   - label: Power
     value: None. No tools or batteries needed.
 

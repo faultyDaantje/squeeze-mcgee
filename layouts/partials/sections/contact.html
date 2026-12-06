@@ -5,7 +5,7 @@
       <h2>{{ .Title }}</h2>
       <div class="prose">{{ .Content }}</div>
       <p class="actions">
-        {{ with site.Params.email }}<a class="btn" href="mailto:{{ . }}">Email us</a>{{ end }}
+        {{ with site.Params.email }}<a class="btn" href="mailto:{{ . }}">{{ i18n "email_us" }}</a>{{ end }}
         {{ with .Params.donate }}<a class="btn btn--ghost" href="{{ .url }}" target="_blank" rel="noopener">{{ .label }}</a>{{ end }}
       </p>
       {{ partial "social.html" . }}
