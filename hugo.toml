@@ -2,7 +2,7 @@
 #  Squeeze McGee – site settings
 #  Change the values below; everything else updates automatically.
 # ─────────────────────────────────────────────────────────────
-baseURL      = "https://example.com/"   # <- your real web address once you publish
+baseURL      = "https://squeezemcgee.xyz/"   # <- your real web address once you publish
 languageCode = "en"
 title        = "Squeeze McGee"
 
@@ -55,6 +55,3 @@ enableRobotsTXT = true
   [[params.social]]
     name = "Instagram"
     url  = "https://www.instagram.com/officialsqueezemcgee/"
-  [[params.social]]
-    name = "TikTok"
-    url  = "https://tiktok.com/"
