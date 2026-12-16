@@ -4,7 +4,7 @@ type: text
 weight: 9
 tone: paper
 nav: About
-placeholder: "Photo: the team at work"
+image: images/Group.jpeg
 ---
 Squeeze McGee is a student company started by students at HZ. We sell the Tube Squeezer: a simple tool that helps people waste less of the things that come in tubes.
 

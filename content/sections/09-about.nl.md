@@ -4,7 +4,7 @@ type: text
 weight: 9
 tone: paper
 nav: Over ons
-placeholder: "Foto: het team aan het werk"
+image: images/Group.jpeg
 ---
 Squeeze McGee is een studentenbedrijf, opgericht door studenten van HZ. Wij verkopen de Tube Squeezer: een handig hulpmiddel waarmee mensen minder verspillen van de producten die in tubes zitten.
 

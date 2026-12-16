@@ -4,6 +4,7 @@ type: team
 weight: 10
 tone: white
 nav: Team
+draft: true
 items:
   - name: "Daniels"
     role: "CEO"
